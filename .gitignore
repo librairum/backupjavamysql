@@ -1,0 +1,8 @@
+# Ignorar archivos sensibles y pesados
+backup_config.txt
+*.exe
+*.jar
+*.log
+jre/
+bin/
+lib/
