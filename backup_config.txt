@@ -1,0 +1,2 @@
+horaInicio|prefijonombre|rutabackup|hostdb|nombrebd|usuariobd|clavebd|puertobd|activar
+14:00|backup|C:\backups_mysql||||||true|C:\AppBackup\bin\mysqldump.exe
